@@ -1,0 +1,6 @@
+{
+  "name": "Power Zone Gym",
+  "description": "SEO Optimized Gym Website for Power Zone Gym in Lahore",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

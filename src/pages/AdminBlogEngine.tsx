@@ -89,8 +89,8 @@ export function AdminBlogEngine() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             
             {/* Left Column: Generator Form */}
-            <div className="lg:col-span-1">
-              <div className="bg-zinc-900 border border-white/10 rounded-sm p-6 sticky top-24">
+            <div className="lg:col-span-1 space-y-6">
+              <div className="bg-zinc-900 border border-white/10 rounded-sm p-6">
                 <h2 className="text-xl font-bold font-heading uppercase flex items-center mb-6">
                   <PenTool className="h-5 w-5 text-brand-red mr-2" />
                   AI Blog Generator
@@ -141,6 +141,30 @@ export function AdminBlogEngine() {
                     <p className="text-xs text-zinc-500 mt-3 text-center">Uses Gemini AI to write 1200+ words of SEO optimized content including internal links & FAQ schemas.</p>
                   </div>
                 </form>
+              </div>
+
+              {/* Keyword Ideas */}
+              <div className="bg-zinc-900 border border-white/10 rounded-sm p-6 sticky top-24">
+                 <h2 className="text-sm font-bold font-heading uppercase text-white mb-4">Trending Low-Competition Keywords</h2>
+                 <div className="flex flex-wrap gap-2">
+                    {[
+                      "fat loss diet plan pakistani",
+                      "first day at gym what to do",
+                      "affordable gym in Shahodi Garhi",
+                      "skinny guy bulking workout",
+                      "beginner gym workout plan female",
+                      "how to reduce thigh fat",
+                      "personal trainer cost in Lahore"
+                    ].map(kw => (
+                       <button
+                         key={kw}
+                         onClick={() => setKeyword(kw)}
+                         className="text-left text-xs bg-black border border-white/5 hover:border-brand-red px-3 py-2 rounded-sm text-zinc-300 transition-colors"
+                       >
+                          {kw}
+                       </button>
+                    ))}
+                 </div>
               </div>
             </div>
 

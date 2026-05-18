@@ -14,6 +14,7 @@ import { Contact } from './pages/Contact';
 import { Blog } from './pages/Blog';
 import { BlogPost } from './pages/BlogPost';
 import { AdminBlogEngine } from './pages/AdminBlogEngine';
+import { CityLanding } from './pages/CityLanding';
 
 const router = createBrowserRouter([
   {
@@ -28,6 +29,7 @@ const router = createBrowserRouter([
       { path: "blog", element: <Blog /> },
       { path: "blog/:id", element: <BlogPost /> },
       { path: "admin", element: <AdminBlogEngine /> },
+      { path: "gym-in/:cityParams", element: <CityLanding /> },
     ],
   },
 ]);

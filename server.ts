@@ -187,16 +187,21 @@ app.post('/api/blogs/generate', async (req, res) => {
     
     // We explicitly supply system instructions to return JSON containing title, description, content, tags, schema
     const prompt = `
-You are an expert SEO blog writer for a gym website called "POWER ZONE GYM" in Shahodi Garhi, Lahore.
-Generate a high-ranking SEO blog article targeting the keyword: "${keyword}".
+You are an expert SEO blog writer for a fitness website (POWER ZONE GYM in Lahore).
+Write a high-ranking SEO article targeting the keyword: "${keyword}".
 
 Requirements:
-- 1000–1500 words
-- SEO optimized for Google ranking
+- 1500 words
+- Beginner-friendly
 - Include H2, H3 structure (avoid H1 inside content, use H2 for main sections)
-- Add keyword naturally 5–8 times
-- Include FAQ section at the end of content
-- Include internal links to /pricing, /location, /contact
+- Add keyword naturally throughout article
+- Include:
+  - workout tips
+  - nutrition advice
+  - FAQ section
+  - internal links to /pricing, /location, /contact
+- Optimize for Google featured snippets
+- Add a strong call-to-action for joining the gym
 - Tone: professional fitness coach
 - Goal: rank on Google and bring gym leads
 

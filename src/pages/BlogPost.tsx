@@ -33,7 +33,7 @@ export function BlogPost() {
     return (
       <div className="py-32 text-center min-h-[60vh] flex flex-col justify-center items-center">
         <h1 className="text-4xl font-bold font-heading uppercase mb-4">Post Not Found</h1>
-        <Link to="/blog" className="text-brand-red uppercase tracking-wider font-semibold">Return to Blog</Link>
+        <Link to="/blog" className="text-primary-500 uppercase tracking-wider font-semibold">Return to Blog</Link>
       </div>
     );
   }
@@ -87,7 +87,7 @@ export function BlogPost() {
           </Link>
           
           <div className="mb-10 text-center">
-            <div className="inline-block bg-brand-red/20 text-brand-red px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+            <div className="inline-block bg-primary-500/20 text-primary-500 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
               {post.category}
             </div>
             <h1 className="text-4xl md:text-5xl font-black font-heading uppercase tracking-wider mb-6 leading-tight">
@@ -101,15 +101,15 @@ export function BlogPost() {
           </div>
 
           <div 
-            className="prose prose-invert prose-lg max-w-none prose-headings:font-heading prose-headings:uppercase prose-a:text-brand-red hover:prose-a:text-brand-red/80 space-y-6 text-zinc-300"
+            className="prose prose-invert prose-lg max-w-none prose-headings:font-heading prose-headings:uppercase prose-a:text-primary-500 hover:prose-a:text-primary-500/80 space-y-6 text-zinc-300"
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
           
           <div className="bg-zinc-900 border border-white/10 p-6 rounded-sm mt-16 mb-8 text-center">
-            <h3 className="mt-0 text-brand-red font-bold font-heading uppercase text-xl mb-4">Ready to Transform Your Body in Lahore?</h3>
+            <h3 className="mt-0 text-primary-500 font-bold font-heading uppercase text-xl mb-4">Ready to Transform Your Body in Lahore?</h3>
             <p className="mb-6 text-zinc-400">Join POWER ZONE GYM today and get a personalized workout plan from our elite experts.</p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <Link to="/pricing" className="bg-brand-red hover:bg-brand-red/90 text-white px-8 py-3 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center justify-center no-underline">
+              <Link to="/pricing" className="bg-primary-500 hover:bg-primary-500/90 text-white px-8 py-3 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center justify-center no-underline">
                 View Plans
               </Link>
               <a href="https://wa.me/923044603006" target="_blank" rel="noreferrer" className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-8 py-3 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center justify-center no-underline">

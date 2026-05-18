@@ -59,22 +59,22 @@ export function Pricing() {
             {plans.map((plan, i) => (
               <div 
                 key={i} 
-                className={`relative bg-zinc-900 border ${plan.popular ? 'border-brand-red' : 'border-white/10'} p-8 rounded-sm flex flex-col pt-12`}
+                className={`relative bg-zinc-900 border ${plan.popular ? 'border-primary-500' : 'border-white/10'} p-8 rounded-sm flex flex-col pt-12`}
               >
                 {plan.popular && (
-                  <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-brand-red text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
+                  <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary-500 text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">
                     Most Popular
                   </div>
                 )}
                 
                 <h3 className="text-2xl font-black font-heading uppercase mb-2">{plan.name}</h3>
                 <p className="text-zinc-400 text-sm mb-6">{plan.description}</p>
-                <div className="text-4xl font-bold mb-8 text-brand-red">{plan.price}<span className="text-lg text-zinc-500 font-normal"> /term</span></div>
+                <div className="text-4xl font-bold mb-8 text-primary-500">{plan.price}<span className="text-lg text-zinc-500 font-normal"> /term</span></div>
                 
                 <ul className="space-y-4 mb-8 flex-grow">
                   {plan.features.map((feat, j) => (
                     <li key={j} className="flex items-center text-sm text-zinc-300">
-                      <Check className="h-5 w-5 text-brand-red mr-3 flex-shrink-0" />
+                      <Check className="h-5 w-5 text-primary-500 mr-3 flex-shrink-0" />
                       {feat}
                     </li>
                   ))}
@@ -82,7 +82,7 @@ export function Pricing() {
 
                 <Link 
                   to="/contact" 
-                  className={`w-full py-4 text-center rounded-sm font-bold uppercase tracking-widest transition-colors ${plan.popular ? 'bg-brand-red hover:bg-brand-red/90 text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
+                  className={`w-full py-4 text-center rounded-sm font-bold uppercase tracking-widest transition-colors ${plan.popular ? 'bg-primary-500 hover:bg-primary-500/90 text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
                 >
                   Choose Plan
                 </Link>

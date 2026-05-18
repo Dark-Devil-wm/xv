@@ -17,7 +17,7 @@ export function About() {
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-5xl md:text-6xl font-black font-heading uppercase tracking-wider mb-4">About Us</h1>
-          <p className="text-xl text-brand-red font-medium uppercase tracking-widest">Professional Gym Trainers in Lahore</p>
+          <p className="text-xl text-primary-500 font-medium uppercase tracking-widest">Professional Gym Trainers in Lahore</p>
         </div>
       </section>
 
@@ -36,15 +36,15 @@ export function About() {
               
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
                 <div className="bg-zinc-900 border border-white/5 p-6 text-center rounded-sm">
-                  <Award className="h-8 w-8 text-brand-red mx-auto mb-3" />
+                  <Award className="h-8 w-8 text-primary-500 mx-auto mb-3" />
                   <h3 className="font-heading font-bold text-lg">Elite Trainers</h3>
                 </div>
                 <div className="bg-zinc-900 border border-white/5 p-6 text-center rounded-sm">
-                  <Target className="h-8 w-8 text-brand-red mx-auto mb-3" />
+                  <Target className="h-8 w-8 text-primary-500 mx-auto mb-3" />
                   <h3 className="font-heading font-bold text-lg">Proven Results</h3>
                 </div>
                 <div className="bg-zinc-900 border border-white/5 p-6 text-center rounded-sm">
-                  <Heart className="h-8 w-8 text-brand-red mx-auto mb-3" />
+                  <Heart className="h-8 w-8 text-primary-500 mx-auto mb-3" />
                   <h3 className="font-heading font-bold text-lg">Welcoming Vibe</h3>
                 </div>
               </div>

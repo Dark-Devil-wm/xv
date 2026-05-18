@@ -31,7 +31,7 @@ export function Home() {
             transition={{ duration: 0.6 }}
             className="text-3xl md:text-5xl font-black mb-6 leading-tight"
           >
-            TRANSFORM YOUR <span className="text-brand-red">BODY</span>,<br/>
+            TRANSFORM YOUR <span className="text-primary-500">BODY</span>,<br/>
             TRANSFORM YOUR <span className="text-brand-blue">LIFE</span>
           </motion.h1>
           <motion.p 
@@ -48,7 +48,7 @@ export function Home() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="flex flex-col sm:flex-row items-center justify-center gap-4"
           >
-            <Link to="/pricing" className="w-full sm:w-auto bg-brand-red hover:bg-brand-red/90 text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center justify-center">
+            <Link to="/pricing" className="w-full sm:w-auto bg-primary-500 hover:bg-primary-500/90 text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center justify-center">
               Join Now <ChevronRight className="ml-2 h-5 w-5" />
             </Link>
             <Link to="/contact" className="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white border border-white/20 px-8 py-4 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center justify-center">
@@ -62,7 +62,7 @@ export function Home() {
       <section className="py-24 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-brand-red font-bold tracking-widest text-sm uppercase mb-2">Our Expertise</h2>
+            <h2 className="text-primary-500 font-bold tracking-widest text-sm uppercase mb-2">Our Expertise</h2>
             <h3 className="text-4xl md:text-5xl font-black font-heading uppercase">Premium Fitness Services</h3>
           </div>
           
@@ -79,7 +79,7 @@ export function Home() {
                 <div className="p-6">
                   <h4 className="text-xl font-bold uppercase font-heading mb-2">{service.title}</h4>
                   <p className="text-zinc-400 text-sm leading-relaxed mb-4">{service.desc}</p>
-                  <Link to="/about" className="text-brand-red text-sm font-semibold uppercase tracking-wider flex items-center">
+                  <Link to="/about" className="text-primary-500 text-sm font-semibold uppercase tracking-wider flex items-center">
                     Learn More <ArrowRight className="ml-1 h-4 w-4" />
                   </Link>
                 </div>
@@ -94,7 +94,7 @@ export function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-brand-red font-bold tracking-widest text-sm uppercase mb-2">Why Choose Us</h2>
+              <h2 className="text-primary-500 font-bold tracking-widest text-sm uppercase mb-2">Why Choose Us</h2>
               <h3 className="text-4xl md:text-5xl font-black font-heading uppercase mb-6">More Than Just A Gym</h3>
               <p className="text-zinc-400 mb-8 leading-relaxed text-lg">
                 We are more than just a place to sweat. Power Zone Gym provides the environment, the tools, and the expert guidance you need to smash your fitness goals safely and effectively.
@@ -108,8 +108,8 @@ export function Home() {
                   { icon: Clock, text: 'Clean Environment & Flexible Timings' }
                 ].map((item, i) => (
                   <div key={i} className="flex items-center space-x-4 bg-zinc-900/50 p-4 rounded-sm border border-white/5">
-                    <div className="bg-brand-red/10 p-3 rounded-full">
-                      <item.icon className="h-6 w-6 text-brand-red" />
+                    <div className="bg-primary-500/10 p-3 rounded-full">
+                      <item.icon className="h-6 w-6 text-primary-500" />
                     </div>
                     <span className="font-semibold">{item.text}</span>
                   </div>
@@ -121,7 +121,7 @@ export function Home() {
               <div className="aspect-[3/4] rounded-sm overflow-hidden border border-white/10 relative z-10">
                  <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&q=80&w=1000" alt="Gym training" className="w-full h-full object-cover" />
               </div>
-              <div className="absolute -bottom-6 -right-6 w-64 h-64 bg-brand-red/20 rounded-full blur-3xl -z-10"></div>
+              <div className="absolute -bottom-6 -right-6 w-64 h-64 bg-primary-500/20 rounded-full blur-3xl -z-10"></div>
             </div>
           </div>
         </div>
@@ -129,7 +129,7 @@ export function Home() {
 
       {/* CTA Section */}
       <section className="py-24 relative overflow-hidden">
-        <div className="absolute inset-0 bg-brand-red z-0">
+        <div className="absolute inset-0 bg-primary-500 z-0">
            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=2000" className="w-full h-full object-cover mix-blend-overlay opacity-20" alt="background" />
         </div>
         <div className="relative z-10 max-w-4xl mx-auto text-center px-4">

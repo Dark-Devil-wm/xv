@@ -32,8 +32,8 @@ export function CityLanding() {
         </div>
         
         <div className="relative z-10 text-center px-4 max-w-5xl mx-auto pt-20">
-          <div className="inline-block bg-brand-red/20 border border-brand-red/30 px-4 py-2 rounded-full mb-6">
-            <span className="text-brand-red font-bold uppercase tracking-wider text-sm flex items-center">
+          <div className="inline-block bg-primary-500/20 border border-primary-500/30 px-4 py-2 rounded-full mb-6">
+            <span className="text-primary-500 font-bold uppercase tracking-wider text-sm flex items-center">
               <MapPin className="h-4 w-4 mr-2" /> Top Rated Fitness Center in {city}
             </span>
           </div>
@@ -43,7 +43,7 @@ export function CityLanding() {
             transition={{ duration: 0.6 }}
             className="text-4xl md:text-6xl font-black font-heading mb-6 leading-tight uppercase"
           >
-            The Best Gym in <span className="text-brand-red">{city}</span> For <br/> Real Results
+            The Best Gym in <span className="text-primary-500">{city}</span> For <br/> Real Results
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
@@ -61,7 +61,7 @@ export function CityLanding() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="flex flex-col sm:flex-row items-center justify-center gap-4"
           >
-            <Link to="/pricing" className="w-full sm:w-auto bg-brand-red hover:bg-brand-red/90 text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center justify-center">
+            <Link to="/pricing" className="w-full sm:w-auto bg-primary-500 hover:bg-primary-500/90 text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest transition-colors flex items-center justify-center">
               View Affordable Memberships
             </Link>
           </motion.div>
@@ -76,7 +76,7 @@ export function CityLanding() {
             
             {/* Left Column: 1200+ Word Content */}
             <div className="lg:col-span-8 prose prose-invert prose-lg max-w-none prose-headings:font-heading prose-headings:uppercase">
-              <h2 className="text-3xl font-black text-white text-brand-red mb-6">Why We Are Rated the Best Gym in {city}</h2>
+              <h2 className="text-3xl font-black text-white text-primary-500 mb-6">Why We Are Rated the Best Gym in {city}</h2>
               <p>
                 When it comes to achieving your fitness goals, the environment you train in matters. Finding the <strong>best gym in {city}</strong> is about more than just locating a room full of weights; it is about discovering a community that pushes you to be your absolute best. Here at POWER ZONE GYM, we have built a reputation as the foremost <strong>fitness center in {city}</strong> because we focus entirely on client results, safety, and hygiene.
               </p>
@@ -102,14 +102,14 @@ export function CityLanding() {
               </p>
 
               <div className="bg-zinc-900 border border-white/10 p-8 rounded-sm my-10">
-                <h4 className="text-xl font-bold text-brand-red mb-4">Our Core Amenities</h4>
+                <h4 className="text-xl font-bold text-primary-500 mb-4">Our Core Amenities</h4>
                 <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-0 mb-0 list-none pl-0">
-                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-brand-red mr-3" /> Fully Air Conditioned Hall</li>
-                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-brand-red mr-3" /> Imported Heavy Duty Machines</li>
-                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-brand-red mr-3" /> Free Weight Area (Dumbbells up to 50kg)</li>
-                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-brand-red mr-3" /> Professional Cardio Deck</li>
-                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-brand-red mr-3" /> Clean Lockers & Changing Rooms</li>
-                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-brand-red mr-3" /> Nutritional Supplements Shop</li>
+                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-primary-500 mr-3" /> Fully Air Conditioned Hall</li>
+                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-primary-500 mr-3" /> Imported Heavy Duty Machines</li>
+                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-primary-500 mr-3" /> Free Weight Area (Dumbbells up to 50kg)</li>
+                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-primary-500 mr-3" /> Professional Cardio Deck</li>
+                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-primary-500 mr-3" /> Clean Lockers & Changing Rooms</li>
+                  <li className="flex items-center"><CheckCircle2 className="h-5 w-5 text-primary-500 mr-3" /> Nutritional Supplements Shop</li>
                 </ul>
               </div>
 
@@ -136,15 +136,15 @@ export function CityLanding() {
                   <h3 className="text-xl font-bold font-heading uppercase mb-4 border-b border-white/10 pb-4">Locate Us in {city}</h3>
                   <div className="space-y-4 text-zinc-300 text-sm">
                     <p className="flex items-start">
-                      <MapPin className="h-5 w-5 text-brand-red mr-3 shrink-0" />
+                      <MapPin className="h-5 w-5 text-primary-500 mr-3 shrink-0" />
                       <span>Conveniently located in the heart of {city}, easily accessible from all major landmarks including the main commercial market and nearby residential sectors.</span>
                     </p>
                     <p className="flex items-start">
-                      <Clock className="h-5 w-5 text-brand-red mr-3 shrink-0" />
+                      <Clock className="h-5 w-5 text-primary-500 mr-3 shrink-0" />
                       <span><strong>Open Mon-Sat:</strong> early morning to late night to accommodate all schedules.</span>
                     </p>
                     <p className="flex items-start">
-                      <ShieldCheck className="h-5 w-5 text-brand-red mr-3 shrink-0" />
+                      <ShieldCheck className="h-5 w-5 text-primary-500 mr-3 shrink-0" />
                       <span>Secure parking space available for all gym members.</span>
                     </p>
                   </div>
@@ -179,7 +179,7 @@ export function CityLanding() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 relative overflow-hidden bg-brand-red">
+      <section className="py-20 relative overflow-hidden bg-primary-500">
         <div className="absolute inset-0 bg-black/80 z-0 mix-blend-overlay"></div>
         <div className="relative z-10 max-w-4xl mx-auto text-center px-4">
           <h2 className="text-3xl md:text-5xl font-black font-heading uppercase tracking-wider mb-6">Ready to Join the Best Gym in {city}?</h2>

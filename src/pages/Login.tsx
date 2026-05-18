@@ -1,13 +1,13 @@
 import { motion } from 'motion/react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Globe, ArrowRight } from 'lucide-react';
-import { useState } from 'react';
+import { useState, FormEvent } from 'react';
 
 export function Login() {
   const navigate = useNavigate();
   const [isLoading, setIsLoading] = useState(false);
 
-  const handleLogin = (e: React.FormEvent) => {
+  const handleLogin = (e: FormEvent) => {
     e.preventDefault();
     setIsLoading(true);
     setTimeout(() => {

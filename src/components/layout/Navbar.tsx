@@ -34,8 +34,8 @@ export function Navbar() {
                 key={link.name}
                 to={link.path}
                 className={cn(
-                  'text-sm font-medium transition-colors hover:text-brand-red uppercase tracking-wider',
-                  location.pathname === link.path ? 'text-brand-red' : 'text-zinc-300'
+                  'text-sm font-medium transition-colors hover:text-primary-500 uppercase tracking-wider',
+                  location.pathname === link.path ? 'text-primary-500' : 'text-zinc-300'
                 )}
               >
                 {link.name}
@@ -46,7 +46,7 @@ export function Navbar() {
           <div className="hidden md:flex items-center">
             <Link
               to="/contact"
-              className="bg-brand-red hover:bg-brand-red/90 text-white px-6 py-2.5 rounded-sm font-semibold transition-colors uppercase tracking-wider text-sm"
+              className="bg-primary-500 hover:bg-primary-500/90 text-white px-6 py-2.5 rounded-sm font-semibold transition-colors uppercase tracking-wider text-sm"
             >
               Join Now
             </Link>
@@ -82,7 +82,7 @@ export function Navbar() {
                   className={cn(
                     'block px-3 py-3 rounded-md text-base font-medium uppercase tracking-wider',
                     location.pathname === link.path
-                      ? 'bg-brand-red/10 text-brand-red'
+                      ? 'bg-primary-500/10 text-primary-500'
                       : 'text-zinc-300 hover:bg-white/5 hover:text-white'
                   )}
                 >
@@ -92,7 +92,7 @@ export function Navbar() {
               <Link
                 to="/contact"
                 onClick={() => setIsOpen(false)}
-                className="block w-full text-center mt-4 bg-brand-red text-white px-3 py-3 rounded-sm font-semibold uppercase tracking-wider"
+                className="block w-full text-center mt-4 bg-primary-500 text-white px-3 py-3 rounded-sm font-semibold uppercase tracking-wider"
               >
                 Join Now
               </Link>

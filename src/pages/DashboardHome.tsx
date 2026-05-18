@@ -81,8 +81,8 @@ export function DashboardHome() {
           change="-2.4%"
           isPositive={false}
           icon={Users}
-          iconColor="text-brand-red"
-          iconBg="bg-brand-red/10"
+          iconColor="text-primary-500"
+          iconBg="bg-primary-500/10"
         />
         <MetricCard 
           title="Generated Pages"

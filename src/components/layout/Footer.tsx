@@ -17,10 +17,10 @@ export function Footer() {
               Transform your body at Lahore's most premium fitness center. Expert coaching, luxury equipment, and elite atmosphere.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="h-10 w-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-brand-red transition-colors">
+              <a href="#" className="h-10 w-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary-500 transition-colors">
                 <Facebook className="h-5 w-5" />
               </a>
-              <a href="#" className="h-10 w-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-brand-red transition-colors">
+              <a href="#" className="h-10 w-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary-500 transition-colors">
                 <Instagram className="h-5 w-5" />
               </a>
             </div>
@@ -30,10 +30,10 @@ export function Footer() {
           <div>
             <h4 className="text-white font-heading font-semibold text-lg uppercase tracking-wider mb-6">Quick Links</h4>
             <ul className="space-y-4">
-              <li><Link to="/about" className="text-zinc-400 hover:text-brand-red transition-colors">About Us</Link></li>
-              <li><Link to="/pricing" className="text-zinc-400 hover:text-brand-red transition-colors">Membership Plans</Link></li>
-              <li><Link to="/location" className="text-zinc-400 hover:text-brand-red transition-colors">Location</Link></li>
-              <li><Link to="/blog" className="text-zinc-400 hover:text-brand-red transition-colors">Fitness Blog</Link></li>
+              <li><Link to="/about" className="text-zinc-400 hover:text-primary-500 transition-colors">About Us</Link></li>
+              <li><Link to="/pricing" className="text-zinc-400 hover:text-primary-500 transition-colors">Membership Plans</Link></li>
+              <li><Link to="/location" className="text-zinc-400 hover:text-primary-500 transition-colors">Location</Link></li>
+              <li><Link to="/blog" className="text-zinc-400 hover:text-primary-500 transition-colors">Fitness Blog</Link></li>
             </ul>
           </div>
 
@@ -53,15 +53,15 @@ export function Footer() {
             <h4 className="text-white font-heading font-semibold text-lg uppercase tracking-wider mb-6">Contact Us</h4>
             <ul className="space-y-4">
               <li className="flex items-start">
-                <MapPin className="h-5 w-5 text-brand-red mr-3 mt-1 flex-shrink-0" />
+                <MapPin className="h-5 w-5 text-primary-500 mr-3 mt-1 flex-shrink-0" />
                 <span className="text-zinc-400">Marghzar Housing Scheme, Lahore, Pakistan</span>
               </li>
               <li className="flex items-center">
-                <Phone className="h-5 w-5 text-brand-red mr-3 flex-shrink-0" />
+                <Phone className="h-5 w-5 text-primary-500 mr-3 flex-shrink-0" />
                 <span className="text-zinc-400">0304 4603006</span>
               </li>
               <li className="flex items-center">
-                <Mail className="h-5 w-5 text-brand-red mr-3 flex-shrink-0" />
+                <Mail className="h-5 w-5 text-primary-500 mr-3 flex-shrink-0" />
                 <span className="text-zinc-400">info@powerzone.com.pk</span>
               </li>
             </ul>
@@ -71,8 +71,8 @@ export function Footer() {
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-zinc-500 text-sm">
           <p>&copy; {new Date().getFullYear()} POWER ZONE GYM. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
-            <Link to="/about" className="hover:text-brand-red transition-colors">Privacy</Link>
-            <Link to="/admin" className="hover:text-brand-red transition-colors flex items-center gap-1">
+            <Link to="/about" className="hover:text-primary-500 transition-colors">Privacy</Link>
+            <Link to="/admin" className="hover:text-primary-500 transition-colors flex items-center gap-1">
               <Settings className="h-3 w-3" /> System Admin
             </Link>
           </div>

@@ -21,7 +21,7 @@ export function Location() {
             <div className="lg:col-span-1 space-y-8">
               <div className="bg-zinc-900 border border-white/10 p-8 rounded-sm">
                 <div className="flex items-start mb-6">
-                  <MapPin className="h-6 w-6 text-brand-red mr-4 mt-1 flex-shrink-0" />
+                  <MapPin className="h-6 w-6 text-primary-500 mr-4 mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="text-xl font-bold font-heading uppercase mb-2">Address</h3>
                     <p className="text-zinc-400">
@@ -37,7 +37,7 @@ export function Location() {
                     href="https://maps.google.com" 
                     target="_blank" 
                     rel="noreferrer"
-                    className="flex items-center text-sm font-semibold text-brand-red hover:text-white transition-colors"
+                    className="flex items-center text-sm font-semibold text-primary-500 hover:text-white transition-colors"
                   >
                     <Navigation className="h-4 w-4 mr-2" />
                     Get Directions
@@ -47,7 +47,7 @@ export function Location() {
 
               <div className="bg-zinc-900 border border-white/10 p-8 rounded-sm">
                 <div className="flex items-start">
-                  <Clock className="h-6 w-6 text-brand-red mr-4 mt-1 flex-shrink-0" />
+                  <Clock className="h-6 w-6 text-primary-500 mr-4 mt-1 flex-shrink-0" />
                   <div className="w-full">
                     <h3 className="text-xl font-bold font-heading uppercase mb-4">Opening Hours</h3>
                     <ul className="space-y-3 text-sm text-zinc-400">
@@ -61,7 +61,7 @@ export function Location() {
                       </li>
                       <li className="flex justify-between pb-2">
                         <span>Sunday</span>
-                        <span className="text-base font-medium text-brand-red">Closed</span>
+                        <span className="text-base font-medium text-primary-500">Closed</span>
                       </li>
                     </ul>
                   </div>

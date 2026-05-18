@@ -48,19 +48,19 @@ export function Blog() {
                         alt={post.title} 
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" 
                       />
-                      <div className="absolute top-4 left-4 bg-brand-red text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-sm shadow-md">
+                      <div className="absolute top-4 left-4 bg-primary-500 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-sm shadow-md">
                         {post.category}
                       </div>
                     </div>
                     <div className="p-6 flex flex-col flex-1">
                       <p className="text-zinc-500 text-sm mb-3">{post.date}</p>
-                      <h2 className="text-2xl font-bold font-heading uppercase mb-3 group-hover:text-brand-red transition-colors line-clamp-2">
+                      <h2 className="text-2xl font-bold font-heading uppercase mb-3 group-hover:text-primary-500 transition-colors line-clamp-2">
                         {post.title}
                       </h2>
                       <p className="text-zinc-400 text-sm mb-4 line-clamp-3 flex-1">
                         {post.excerpt}
                       </p>
-                      <span className="text-brand-red text-sm font-semibold uppercase tracking-wider mt-auto inline-flex items-center">
+                      <span className="text-primary-500 text-sm font-semibold uppercase tracking-wider mt-auto inline-flex items-center">
                         Read Article <span className="ml-2 group-hover:translate-x-1 transition-transform">&rarr;</span>
                       </span>
                     </div>

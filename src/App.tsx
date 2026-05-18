@@ -16,11 +16,30 @@ import { LeadsCRM } from './pages/LeadsCRM';
 import { SEOOptimizer } from './pages/SEOOptimizer';
 import { LandingPage } from './pages/LandingPage';
 import { Login } from './pages/Login';
+import { GymLayout } from './components/GymLayout';
+import { Home } from './pages/Home';
+import { About } from './pages/About';
+import { Contact } from './pages/Contact';
+import { AdminBlogEngine } from './pages/AdminBlogEngine';
+
+import { Pricing } from './pages/Pricing';
+import { Blog } from './pages/Blog';
+import { BlogPost } from './pages/BlogPost';
+import { Services } from './pages/Services';
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <LandingPage />,
+    element: <GymLayout />,
+    children: [
+      { index: true, element: <Home /> },
+      { path: "about", element: <About /> },
+      { path: "services", element: <Services /> },
+      { path: "pricing", element: <Pricing /> },
+      { path: "blog", element: <Blog /> },
+      { path: "blog/:id", element: <BlogPost /> },
+      { path: "contact", element: <Contact /> },
+    ]
   },
   {
     path: "/login",
@@ -39,9 +58,10 @@ const router = createBrowserRouter([
       { path: "sites/:id", element: <SiteDashboard /> },
       { path: "keywords", element: <KeywordSystem /> },
       { path: "blogs", element: <BlogEngineOverview /> },
+      { path: "seo", element: <SEOOptimizer /> },
       { path: "local", element: <LocalSEO /> },
       { path: "leads", element: <LeadsCRM /> },
-      { path: "optimizer", element: <SEOOptimizer /> },
+      { path: "settings", element: <AdminBlogEngine /> },
     ],
   },
 ]);

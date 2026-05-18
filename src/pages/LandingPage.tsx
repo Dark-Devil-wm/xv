@@ -4,30 +4,14 @@ import { Globe, ArrowRight, Zap, Target, BarChart, CheckCircle2 } from 'lucide-r
 
 export function LandingPage() {
   return (
-    <div className="min-h-screen bg-dark-900 text-slate-300 font-sans selection:bg-primary-500 selection:text-white overflow-hidden">
+    <div className="overflow-hidden relative">
       {/* Background Effects */}
       <div className="absolute top-0 left-0 w-full h-[500px] bg-gradient-to-b from-primary-600/20 to-transparent pointer-events-none"></div>
       <div className="absolute top-0 right-1/4 w-96 h-96 bg-primary-500/10 rounded-full blur-[100px] mix-blend-screen pointer-events-none"></div>
       <div className="absolute top-48 left-1/4 w-72 h-72 bg-accent/10 rounded-full blur-[100px] mix-blend-screen pointer-events-none"></div>
 
-      {/* Nav */}
-      <nav className="container mx-auto px-6 py-6 flex items-center justify-between relative z-10">
-        <div className="flex items-center">
-          <Globe className="h-8 w-8 text-primary-400 mr-2" />
-          <span className="font-display font-bold text-2xl text-white tracking-tight">GymRank<span className="text-primary-500">AI</span></span>
-        </div>
-        <div className="hidden md:flex items-center space-x-8 text-sm font-medium">
-          <a href="#features" className="text-slate-300 hover:text-white transition-colors">Features</a>
-          <a href="#pricing" className="text-slate-300 hover:text-white transition-colors">Pricing</a>
-          <Link to="/login" className="text-slate-300 hover:text-white transition-colors">Log in</Link>
-          <Link to="/login" className="px-5 py-2.5 bg-white text-dark-900 hover:bg-slate-200 rounded-lg font-bold transition-colors">
-            Start Free Trial
-          </Link>
-        </div>
-      </nav>
-
       {/* Hero */}
-      <main className="container mx-auto px-6 pt-32 pb-24 text-center relative z-10">
+      <main className="container mx-auto px-6 pt-20 pb-24 text-center relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

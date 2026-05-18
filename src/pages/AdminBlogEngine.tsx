@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, FormEvent } from 'react';
 import { SEO } from '../components/SEO';
 import { Settings, PenTool, RefreshCw, Trash2, Check, LayoutDashboard } from 'lucide-react';
 import { motion } from 'motion/react';
@@ -28,7 +28,7 @@ export function AdminBlogEngine() {
     }
   };
 
-  const handleGenerate = async (e: React.FormEvent) => {
+  const handleGenerate = async (e: FormEvent) => {
     e.preventDefault();
     if (!keyword) return;
     
@@ -69,13 +69,13 @@ export function AdminBlogEngine() {
         description="Private portal for automated blog generation"
       />
       
-      <div className="bg-[#050505] min-h-screen pt-24 pb-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="bg-transparent pb-12 relative w-full h-full">
+        <div className="max-w-7xl mx-auto">
           
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
             <div>
               <h1 className="text-3xl font-black font-heading uppercase text-white flex items-center gap-3">
-                <LayoutDashboard className="text-brand-red h-8 w-8" />
+                <LayoutDashboard className="text-primary-500 h-8 w-8" />
                 SEO Traffic Engine
               </h1>
               <p className="text-zinc-400 mt-2">Generate and manage fully-optimized blogs for local traffic.</p>
@@ -92,7 +92,7 @@ export function AdminBlogEngine() {
             <div className="lg:col-span-1 space-y-6">
               <div className="bg-zinc-900 border border-white/10 rounded-sm p-6">
                 <h2 className="text-xl font-bold font-heading uppercase flex items-center mb-6">
-                  <PenTool className="h-5 w-5 text-brand-red mr-2" />
+                  <PenTool className="h-5 w-5 text-primary-500 mr-2" />
                   AI Blog Generator
                 </h2>
                 
@@ -104,7 +104,7 @@ export function AdminBlogEngine() {
                       value={keyword}
                       onChange={e => setKeyword(e.target.value)}
                       placeholder="e.g. gym in Shahodi Garhi" 
-                      className="w-full bg-black border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-colors"
+                      className="w-full bg-black border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors"
                       required
                     />
                   </div>
@@ -114,7 +114,7 @@ export function AdminBlogEngine() {
                     <select 
                       value={category}
                       onChange={e => setCategory(e.target.value)}
-                      className="w-full bg-black border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-colors"
+                      className="w-full bg-black border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors"
                     >
                       <option value="Fitness Tips">Fitness Tips</option>
                       <option value="Workouts">Workouts</option>
@@ -127,7 +127,7 @@ export function AdminBlogEngine() {
                     <button 
                       type="submit" 
                       disabled={generating}
-                      className="w-full bg-brand-red hover:bg-brand-red/90 text-white font-bold uppercase tracking-widest py-4 rounded-sm transition-colors flex justify-center items-center gap-2 disabled:opacity-50"
+                      className="w-full bg-primary-500 hover:bg-primary-500/90 text-white font-bold uppercase tracking-widest py-4 rounded-sm transition-colors flex justify-center items-center gap-2 disabled:opacity-50"
                     >
                       {generating ? (
                         <>
@@ -159,7 +159,7 @@ export function AdminBlogEngine() {
                        <button
                          key={kw}
                          onClick={() => setKeyword(kw)}
-                         className="text-left text-xs bg-black border border-white/5 hover:border-brand-red px-3 py-2 rounded-sm text-zinc-300 transition-colors"
+                         className="text-left text-xs bg-black border border-white/5 hover:border-primary-500 px-3 py-2 rounded-sm text-zinc-300 transition-colors"
                        >
                           {kw}
                        </button>
@@ -173,7 +173,7 @@ export function AdminBlogEngine() {
               <div className="bg-zinc-900 border border-white/10 rounded-sm p-6">
                 <div className="flex justify-between items-center mb-6">
                   <h2 className="text-xl font-bold font-heading uppercase flex items-center">
-                    <Settings className="h-5 w-5 text-brand-red mr-2" />
+                    <Settings className="h-5 w-5 text-primary-500 mr-2" />
                     Published Articles ({blogs.length})
                   </h2>
                   <button onClick={fetchBlogs} className="text-zinc-400 hover:text-white p-2" title="Refresh">
@@ -183,7 +183,7 @@ export function AdminBlogEngine() {
                 
                 {loading ? (
                   <div className="flex justify-center p-12">
-                    <RefreshCw className="h-8 w-8 text-brand-red animate-spin" />
+                    <RefreshCw className="h-8 w-8 text-primary-500 animate-spin" />
                   </div>
                 ) : blogs.length === 0 ? (
                   <div className="text-center py-12 text-zinc-500 border border-dashed border-white/10 rounded-sm">
@@ -201,7 +201,7 @@ export function AdminBlogEngine() {
                       >
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center gap-2 mb-1">
-                            <span className="text-xs font-bold text-brand-red uppercase tracking-wider">{blog.category}</span>
+                            <span className="text-xs font-bold text-primary-500 uppercase tracking-wider">{blog.category}</span>
                             <span className="text-xs text-zinc-500">• {blog.date}</span>
                             {blog.id.includes('lahore') || blog.id.includes('shahodi') ? (
                               <span className="ml-2 inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-green-500/20 text-green-400 border border-green-500/30 uppercase">
@@ -213,7 +213,7 @@ export function AdminBlogEngine() {
                           <p className="text-zinc-400 text-sm mt-1 mb-2 line-clamp-1">{blog.keywords}</p>
                         </div>
                         <div className="flex space-x-2 shrink-0">
-                          <a href={`/blog/${blog.id}`} target="_blank" rel="noreferrer" className="text-sm font-bold uppercase tracking-wider text-white hover:text-brand-red px-3 py-2 bg-zinc-900 border border-white/10 rounded-sm">
+                          <a href={`/blog/${blog.id}`} target="_blank" rel="noreferrer" className="text-sm font-bold uppercase tracking-wider text-white hover:text-primary-500 px-3 py-2 bg-zinc-900 border border-white/10 rounded-sm">
                             View
                           </a>
                           <button onClick={() => handleDelete(blog.id)} className="text-zinc-400 hover:text-red-500 p-2 bg-zinc-900 border border-white/10 rounded-sm transition-colors">

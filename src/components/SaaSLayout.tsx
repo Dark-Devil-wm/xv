@@ -19,8 +19,9 @@ const sidebarLinks = [
   { name: 'AI Blog Engine', icon: PenTool, path: '/dashboard/blogs' },
   { name: 'Keyword Research', icon: Search, path: '/dashboard/keywords' },
   { name: 'Local SEO', icon: MapPin, path: '/dashboard/local' },
-  { name: 'SEO Optimizer', icon: Activity, path: '/dashboard/optimizer' },
+  { name: 'SEO Optimizer', icon: Activity, path: '/dashboard/seo' },
   { name: 'Leads CRM', icon: Users, path: '/dashboard/leads' },
+  { name: 'Admin', icon: Settings, path: '/dashboard/settings' },
 ];
 
 export function SaaSLayout() {

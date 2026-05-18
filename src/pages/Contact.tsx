@@ -22,7 +22,7 @@ export function Contact() {
                   href="https://wa.me/923044603006" 
                   target="_blank" 
                   rel="noreferrer"
-                  className="flex items-center p-6 bg-zinc-900 border border-white/10 hover:border-brand-red rounded-sm transition-colors group"
+                  className="flex items-center p-6 bg-zinc-900 border border-white/10 hover:border-primary-500 rounded-sm transition-colors group"
                 >
                   <div className="bg-[#25D366]/10 p-4 rounded-full mr-6 group-hover:bg-[#25D366]/20 transition-colors">
                     <MessageCircle className="h-8 w-8 text-[#25D366]" />
@@ -34,8 +34,8 @@ export function Contact() {
                 </a>
 
                 <div className="flex items-center p-6 bg-zinc-900 border border-white/10 rounded-sm">
-                  <div className="bg-brand-red/10 p-4 rounded-full mr-6">
-                    <Phone className="h-8 w-8 text-brand-red" />
+                  <div className="bg-primary-500/10 p-4 rounded-full mr-6">
+                    <Phone className="h-8 w-8 text-primary-500" />
                   </div>
                   <div>
                     <h3 className="text-xl font-bold font-heading uppercase mb-1">Call Us</h3>
@@ -56,14 +56,14 @@ export function Contact() {
             </div>
 
             <div className="bg-zinc-900 border border-white/10 p-8 rounded-sm">
-              <h3 className="text-2xl font-bold font-heading uppercase mb-6 text-brand-red">Send a Message</h3>
+              <h3 className="text-2xl font-bold font-heading uppercase mb-6 text-primary-500">Send a Message</h3>
               <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
                 <div>
                   <label htmlFor="name" className="block text-sm font-medium text-zinc-400 mb-2">Full Name</label>
                   <input 
                     type="text" 
                     id="name" 
-                    className="w-full bg-[#050505] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-colors"
+                    className="w-full bg-[#050505] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors"
                     placeholder="John Doe"
                   />
                 </div>
@@ -72,7 +72,7 @@ export function Contact() {
                   <input 
                     type="email" 
                     id="email" 
-                    className="w-full bg-[#050505] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-colors"
+                    className="w-full bg-[#050505] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors"
                     placeholder="john@example.com"
                   />
                 </div>
@@ -81,7 +81,7 @@ export function Contact() {
                   <input 
                     type="tel" 
                     id="phone" 
-                    className="w-full bg-[#050505] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-colors"
+                    className="w-full bg-[#050505] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors"
                     placeholder="0304 4603006"
                   />
                 </div>
@@ -90,13 +90,13 @@ export function Contact() {
                   <textarea 
                     id="message" 
                     rows={4}
-                    className="w-full bg-[#050505] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-brand-red focus:ring-1 focus:ring-brand-red transition-colors resize-none"
+                    className="w-full bg-[#050505] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors resize-none"
                     placeholder="How can we help you?"
                   ></textarea>
                 </div>
                 <button 
                   type="submit" 
-                  className="w-full bg-brand-red hover:bg-brand-red/90 text-white font-bold uppercase tracking-widest py-4 rounded-sm transition-colors"
+                  className="w-full bg-primary-500 hover:bg-primary-500/90 text-white font-bold uppercase tracking-widest py-4 rounded-sm transition-colors"
                 >
                   Send Message
                 </button>

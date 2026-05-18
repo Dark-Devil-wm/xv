@@ -25,7 +25,7 @@ export function FAQ() {
     <section className="py-24 bg-[#0a0a0a] border-t border-white/5">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-brand-red font-bold tracking-widest text-sm uppercase mb-2">Got Questions?</h2>
+          <h2 className="text-primary-500 font-bold tracking-widest text-sm uppercase mb-2">Got Questions?</h2>
           <h3 className="text-4xl md:text-5xl font-black font-heading uppercase">Frequently Asked Questions</h3>
         </div>
         
@@ -33,7 +33,7 @@ export function FAQ() {
           {faqs.map((faq, index) => (
             <div key={index} className="bg-zinc-900 border border-white/10 p-6 rounded-sm">
               <h4 className="text-xl font-bold font-heading uppercase flex items-start mb-3">
-                <HelpCircle className="h-6 w-6 text-brand-red mr-3 flex-shrink-0" />
+                <HelpCircle className="h-6 w-6 text-primary-500 mr-3 flex-shrink-0" />
                 {faq.question}
               </h4>
               <p className="text-zinc-400 leading-relaxed ml-9">{faq.answer}</p>

@@ -4,32 +4,44 @@
  */
 
 import { HelmetProvider } from 'react-helmet-async';
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
-import { Layout } from './components/layout/Layout';
-import { Home } from './pages/Home';
-import { About } from './pages/About';
-import { Pricing } from './pages/Pricing';
-import { Location } from './pages/Location';
-import { Contact } from './pages/Contact';
-import { Blog } from './pages/Blog';
-import { BlogPost } from './pages/BlogPost';
-import { AdminBlogEngine } from './pages/AdminBlogEngine';
-import { CityLanding } from './pages/CityLanding';
+import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom';
+import { SaaSLayout } from './components/SaaSLayout';
+import { DashboardHome } from './pages/DashboardHome';
+import { SitesOverview } from './pages/SitesOverview';
+import { SiteDashboard } from './pages/SiteDashboard';
+import { KeywordSystem } from './pages/KeywordSystem';
+import { BlogEngineOverview } from './pages/BlogEngineOverview';
+import { LocalSEO } from './pages/LocalSEO';
+import { LeadsCRM } from './pages/LeadsCRM';
+import { SEOOptimizer } from './pages/SEOOptimizer';
+import { LandingPage } from './pages/LandingPage';
+import { Login } from './pages/Login';
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <Layout />,
+    element: <LandingPage />,
+  },
+  {
+    path: "/login",
+    element: <Login />,
+  },
+  {
+    path: "/signup",
+    element: <Login />,
+  },
+  {
+    path: "/dashboard",
+    element: <SaaSLayout />,
     children: [
-      { index: true, element: <Home /> },
-      { path: "about", element: <About /> },
-      { path: "pricing", element: <Pricing /> },
-      { path: "location", element: <Location /> },
-      { path: "contact", element: <Contact /> },
-      { path: "blog", element: <Blog /> },
-      { path: "blog/:id", element: <BlogPost /> },
-      { path: "admin", element: <AdminBlogEngine /> },
-      { path: "gym-in/:cityParams", element: <CityLanding /> },
+      { index: true, element: <DashboardHome /> },
+      { path: "sites", element: <SitesOverview /> },
+      { path: "sites/:id", element: <SiteDashboard /> },
+      { path: "keywords", element: <KeywordSystem /> },
+      { path: "blogs", element: <BlogEngineOverview /> },
+      { path: "local", element: <LocalSEO /> },
+      { path: "leads", element: <LeadsCRM /> },
+      { path: "optimizer", element: <SEOOptimizer /> },
     ],
   },
 ]);

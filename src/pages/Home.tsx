@@ -2,6 +2,7 @@ import { SEO } from '../components/SEO';
 import { Link } from 'react-router-dom';
 import { ChevronRight, CheckCircle2, Dumbbell, Users, Clock, ArrowRight } from 'lucide-react';
 import { motion } from 'motion/react';
+import { FAQ } from '../components/FAQ';
 
 export function Home() {
   return (
@@ -9,7 +10,7 @@ export function Home() {
       <SEO 
         title="POWER ZONE GYM | Best Gym in Lahore for Fitness, Fat Loss & Muscle Gain"
         description="Join POWER ZONE GYM in Lahore for professional personal training, fat loss programs, muscle building workouts, and affordable gym memberships."
-        keywords="gym in Lahore, best fitness gym in Lahore, weight loss training Lahore, personal trainer near me, affordable gym membership Lahore"
+        keywords="gym in Lahore, gym in Shahodi Garhi, fitness center near me, best fitness gym in Lahore, weight loss training Punjab, personal trainer near me, affordable gym membership Lahore, bodybuilding gym Pakistan"
       />
 
       {/* Hero Section */}
@@ -144,6 +145,8 @@ export function Home() {
           </div>
         </div>
       </section>
+
+      <FAQ />
     </>
   );
 }

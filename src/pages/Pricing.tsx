@@ -45,7 +45,7 @@ export function Pricing() {
       <SEO 
         title="Gym Membership Plans in Lahore | Affordable Pricing at POWER ZONE GYM"
         description="Explore our cheap gym plans in Lahore. Monthly, 3-month, and yearly affordable fitness memberships available."
-        keywords="cheap gym in Lahore, affordable fitness gym Lahore, gym membership prices"
+        keywords="cheap gym in Lahore, affordable fitness gym Lahore, gym membership prices, affordable gym near me, cheap gym near Shahodi Garhi"
       />
       
       <section className="py-24">

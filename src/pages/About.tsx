@@ -7,6 +7,7 @@ export function About() {
       <SEO 
         title="About POWER ZONE GYM | Professional Gym Trainers in Lahore"
         description="Learn about our mission, our elite trainers, and why POWER ZONE GYM is the top rated fitness center in Marghzar Lahore."
+        keywords="personal trainer in Lahore, best gym in Shahodi Garhi, muscle gain gym Pakistan, fitness coaching Punjab, gym mission"
       />
       
       {/* Header */}

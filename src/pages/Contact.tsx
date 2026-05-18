@@ -7,6 +7,7 @@ export function Contact() {
       <SEO 
         title="Contact POWER ZONE GYM | Join the Best Gym in Lahore"
         description="Get in touch with us. Call, email, or message us on WhatsApp to book your free trial or ask about our fitness programs."
+        keywords="contact gym Lahore, join gym Shahodi Garhi, personal trainer near me, fitness center contact, gym membership inquiry"
       />
       
       <section className="py-24">

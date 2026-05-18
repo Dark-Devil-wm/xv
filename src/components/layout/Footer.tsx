@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Instagram, Facebook, MapPin, Phone, Mail } from 'lucide-react';
+import { Instagram, Facebook, MapPin, Phone, Mail, Settings } from 'lucide-react';
 import logoUrl from '../../assets/images/power_zone_logo_1779090931505.png';
 
 export function Footer() {
@@ -68,8 +68,14 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 border-t border-white/10 text-center text-zinc-500 text-sm">
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center text-zinc-500 text-sm">
           <p>&copy; {new Date().getFullYear()} POWER ZONE GYM. All rights reserved.</p>
+          <div className="flex space-x-6 mt-4 md:mt-0">
+            <Link to="/about" className="hover:text-brand-red transition-colors">Privacy</Link>
+            <Link to="/admin" className="hover:text-brand-red transition-colors flex items-center gap-1">
+              <Settings className="h-3 w-3" /> System Admin
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

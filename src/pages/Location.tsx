@@ -7,7 +7,7 @@ export function Location() {
       <SEO 
         title="Best Gym in Lahore | POWER ZONE GYM Location & Directions"
         description="Find our premium gym located in Marghzar Housing Scheme, Lahore. Get directions and view our operating hours."
-        keywords="gym near me, best gym in Lahore, gym location Lahore, fitness center address"
+        keywords="gym near me, best gym in Shahodi Garhi, gym location Lahore, fitness center address, fitness center near me, bodybuilding gym in Punjab"
       />
       
       <section className="py-24">

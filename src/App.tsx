@@ -13,6 +13,7 @@ import { Location } from './pages/Location';
 import { Contact } from './pages/Contact';
 import { Blog } from './pages/Blog';
 import { BlogPost } from './pages/BlogPost';
+import { AdminBlogEngine } from './pages/AdminBlogEngine';
 
 const router = createBrowserRouter([
   {
@@ -26,6 +27,7 @@ const router = createBrowserRouter([
       { path: "contact", element: <Contact /> },
       { path: "blog", element: <Blog /> },
       { path: "blog/:id", element: <BlogPost /> },
+      { path: "admin", element: <AdminBlogEngine /> },
     ],
   },
 ]);
